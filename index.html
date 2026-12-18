@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#070914">
+  <title>Neon Calc</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="app-shell">
+    <header class="page-header">
+      <p class="eyebrow">SORIA // 1 
+      </p>
+      <h1>CALCU<span>LADORA</span></h1>
+    </header>
+
+    <div class="workspace">
+      <section class="calculator panel" aria-label="Calculadora">
+        <div class="display" aria-live="polite" aria-atomic="true">
+          <div class="display-label">PANTALLA</div>
+          <div class="expression" id="expression" aria-label="Operación">0</div>
+          <div class="result" id="result" aria-label="Resultado">0</div>
+        </div>
+
+        <div class="keypad" aria-label="Teclado de la calculadora">
+          <button class="key key-utility" type="button" data-action="clear" aria-label="Limpiar todo">AC</button>
+          <button class="key key-utility" type="button" data-action="delete" aria-label="Borrar último dígito">DEL</button>
+          <button class="key key-utility" type="button" data-action="percent" aria-label="Porcentaje">%</button>
+          <button class="key key-operator" type="button" data-operator="/" aria-label="Dividir">÷</button>
+
+          <button class="key" type="button" data-number="7">7</button>
+          <button class="key" type="button" data-number="8">8</button>
+          <button class="key" type="button" data-number="9">9</button>
+          <button class="key key-operator" type="button" data-operator="*" aria-label="Multiplicar">×</button>
+
+          <button class="key" type="button" data-number="4">4</button>
+          <button class="key" type="button" data-number="5">5</button>
+          <button class="key" type="button" data-number="6">6</button>
+          <button class="key key-operator" type="button" data-operator="-" aria-label="Restar">−</button>
+
+          <button class="key" type="button" data-number="1">1</button>
+          <button class="key" type="button" data-number="2">2</button>
+          <button class="key" type="button" data-number="3">3</button>
+          <button class="key key-operator" type="button" data-operator="+" aria-label="Sumar">+</button>
+
+          <button class="key key-zero" type="button" data-number="0">0</button>
+          <button class="key" type="button" data-action="decimal" aria-label="Punto decimal">.</button>
+          <button class="key key-equals" type="button" data-action="equals" aria-label="Calcular resultado">=</button>
+        </div>
+        <p class="keyboard-hint">CALCULADORA BASICA</p>
+      </section>
+
+      <section class="history panel" aria-labelledby="history-title">
+        <div class="history-header">
+          <div>
+            <p class="eyebrow"></p>
+            <h2 id="history-title">Historial</h2>
+          </div>
+          <button class="clear-history" id="clear-history" type="button">BORRAR</button>
+        </div>
+        <ol class="history-list" id="history-list" aria-live="polite">
+          <li class="history-empty">Aún no hay operaciones</li>
+        </ol>
+      </section>
+    </div>
+    <footer>SORIA <span>●</span> CALCULADORA</footer>
+  </main>
+</body>
+</html>
